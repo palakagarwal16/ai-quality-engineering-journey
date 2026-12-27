@@ -17,3 +17,6 @@ My 6-month practical learning journey towards AI Quality Engineering.
 
 ## Goal
 Build practical QA and AI testing skills through hands-on projects.
+
+# ai-quality-engineering-journey
+My practical journey towards AI Quality Engineering.
