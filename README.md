@@ -1,22 +1,28 @@
-# AI Quality Engineering Journey
+# AI Quality Engineering
 
-My 6-month practical learning journey towards AI Quality Engineering.
+A hands-on engineering journey focused on building reliable, scalable, and intelligent quality assurance solutions.
 
-## Month 1: Foundations
-- Python fundamentals
-- API testing
-- SQL fundamentals
-- Git and GitHub
-- Pytest basics
+## Focus Areas
+- Python Programming
+- API Testing & Automation
+- SQL & Database Validation
+- UI Automation with Playwright
+- Pytest & Test Framework Design
+- AI/LLM Testing and Evaluation
+- CI/CD & Quality Engineering Practices
 
-## Month 2: Automation
-- Playwright
-- Pytest
-- API automation
-- Framework design
+## Repository Structure
+```text
+ai-quality-engineering-journey/
+├── python/
+├── api-testing/
+├── sql/
+├── automation/
+├── ai-testing/
+└── README.md
+```
 
-## Goal
-Build practical QA and AI testing skills through hands-on projects.
+## Objective
+Develop practical expertise in modern Quality Engineering by combining test automation, backend validation, and AI-driven testing methodologies.
 
-# ai-quality-engineering-journey
-My practical journey towards AI Quality Engineering.
+**Approach:** Build, test, evaluate, document, and continuously improve.
